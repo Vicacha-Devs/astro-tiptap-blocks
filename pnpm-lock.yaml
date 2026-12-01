@@ -118,8 +118,8 @@ importers:
         specifier: 4.18.1
         version: 4.18.1(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-jest-dom:
-        specifier: 5.11.0
-        version: 5.11.0(@testing-library/dom@10.4.2)(eslint@10.15.0(jiti@2.7.0))
+        specifier: 5.12.0
+        version: 5.12.0(@testing-library/dom@10.4.2)(eslint@10.15.0(jiti@2.7.0))
       eslint-plugin-jsx-a11y:
         specifier: 6.10.2
         version: 6.10.2(eslint@10.15.0(jiti@2.7.0))
@@ -3104,8 +3104,8 @@ packages:
       eslint-import-resolver-node:
         optional: true
 
-  eslint-plugin-jest-dom@5.11.0:
-    resolution: {integrity: sha512-w6ejV2uyb9vLpII6ga8J62IKjHIbU68V4cBWkqNylTXxAPn5uAJ71OlLJhZ9kJF2UJZtAQSxcgH/SR0HjxnHtg==}
+  eslint-plugin-jest-dom@5.12.0:
+    resolution: {integrity: sha512-BjrUlnrjJn7qLEDXBVUv1OtkaAOupp+FxR5q2Qwjq4lsXp8elJvcd8QA9b2Nb4bChIX9C5G+QQvwFWmFQiPC0g==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0, npm: '>=6', yarn: '>=1'}
     peerDependencies:
       '@testing-library/dom': ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -8257,7 +8257,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-jest-dom@5.11.0(@testing-library/dom@10.4.2)(eslint@10.15.0(jiti@2.7.0)):
+  eslint-plugin-jest-dom@5.12.0(@testing-library/dom@10.4.2)(eslint@10.15.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)
       requireindex: 1.2.0
