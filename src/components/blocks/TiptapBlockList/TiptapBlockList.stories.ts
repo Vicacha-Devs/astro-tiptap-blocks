@@ -7,7 +7,7 @@ import type {
 } from "../../../types";
 import TiptapBlockList from "./TiptapBlockList.astro";
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/Blocks/TiptapBlockList",
   component: TiptapBlockList,
   tags: ["autodocs", "version:1.1.0"],

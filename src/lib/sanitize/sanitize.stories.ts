@@ -51,7 +51,7 @@ const iframeAndStyleOutputs = {
   helpers: iframeAndStyleInputs.helpers,
 };
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/sanitize",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

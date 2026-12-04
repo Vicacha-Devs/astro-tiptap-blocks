@@ -117,7 +117,7 @@ const kitchenSinkDoc: TiptapDocNode = {
   ],
 };
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/TiptapBlocks",
   component: TiptapBlocks,
   tags: ["autodocs", "version:1.1.0", "new"],

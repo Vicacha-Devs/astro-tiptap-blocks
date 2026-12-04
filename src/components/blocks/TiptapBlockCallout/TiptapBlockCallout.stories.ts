@@ -3,7 +3,7 @@ import preview from "@storybook/preview";
 import type { TiptapConversationHistoryNode, TiptapInformationPaneNode } from "../../../types";
 import TiptapBlockCallout from "./TiptapBlockCallout.astro";
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/Blocks/TiptapBlockCallout",
   component: TiptapBlockCallout,
   tags: ["autodocs", "version:1.1.0", "new"],

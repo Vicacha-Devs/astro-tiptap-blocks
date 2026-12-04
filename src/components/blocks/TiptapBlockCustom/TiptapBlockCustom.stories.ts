@@ -3,7 +3,7 @@ import preview from "@storybook/preview";
 import TiptapBlockCallout from "../TiptapBlockCallout/TiptapBlockCallout.astro";
 import TiptapBlockCustom from "./TiptapBlockCustom.astro";
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/Blocks/TiptapBlockCustom",
   component: TiptapBlockCustom,
   tags: ["autodocs", "version:1.1.0"],

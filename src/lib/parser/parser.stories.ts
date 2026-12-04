@@ -41,7 +41,7 @@ const legacyArrayInput = [
 ];
 const parsedLegacyArray = parseTiptapContent(legacyArrayInput);
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/parser",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

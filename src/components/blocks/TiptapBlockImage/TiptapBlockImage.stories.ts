@@ -6,7 +6,7 @@ import TiptapBlockImage from "./TiptapBlockImage.astro";
 const sampleImageUrl =
   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=960&q=80";
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/Blocks/TiptapBlockImage",
   component: TiptapBlockImage,
   tags: ["autodocs", "version:1.1.0"],

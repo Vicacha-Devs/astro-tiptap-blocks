@@ -53,7 +53,7 @@ const sampleArticle: TiptapDocNode = {
 const fullMetadata = extractDocumentMetadata(sampleArticle, { excerptLength: 110 });
 const readingTime = calculateReadingTime(sampleArticle);
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/metadata",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

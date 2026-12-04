@@ -54,7 +54,7 @@ const previewDoc: TiptapDocNode = {
   ],
 };
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/theme",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

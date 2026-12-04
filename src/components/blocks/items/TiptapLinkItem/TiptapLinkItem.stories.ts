@@ -3,7 +3,7 @@ import preview from "@storybook/preview";
 import type { TiptapLinkMark, TiptapMark } from "../../../../types";
 import TiptapLinkItem from "./TiptapLinkItem.astro";
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/Blocks/Items/TiptapLinkItem",
   component: TiptapLinkItem,
   tags: ["autodocs", "version:1.1.0"],
