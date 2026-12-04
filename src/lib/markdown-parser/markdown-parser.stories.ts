@@ -29,7 +29,7 @@ const losslessCommentMarkdown = [
 
 const parsedLossless = parseTiptapMarkdown(losslessCommentMarkdown);
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/markdown-parser",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

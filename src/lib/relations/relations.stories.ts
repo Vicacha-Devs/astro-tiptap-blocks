@@ -54,7 +54,7 @@ const extracted = extractRelationsFromTiptap(docWithRelations);
 const sampleUri = "tiptap://article/astro-getting-started";
 const parsedUri = parseInternalLinkUri(sampleUri);
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/relations",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

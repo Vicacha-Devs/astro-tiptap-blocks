@@ -24,7 +24,7 @@ const untrustedHtmlWithXss = [
 
 const parsedSanitizedHtml = parseTiptapHtml(untrustedHtmlWithXss);
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Lib/html-parser",
   component: TiptapLibPreview,
   tags: ["autodocs", "version:1.1.0"],

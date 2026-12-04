@@ -3,7 +3,7 @@ import preview from "@storybook/preview";
 import type { TiptapCodeBlockNode } from "../../../types";
 import TiptapBlockCode from "./TiptapBlockCode.astro";
 
-const meta = preview.meta({
+const meta = preview.meta<Record<string, unknown>>({
   title: "Components/Blocks/TiptapBlockCode",
   component: TiptapBlockCode,
   tags: ["autodocs", "version:1.1.0", "security"],
