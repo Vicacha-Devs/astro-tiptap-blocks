@@ -181,7 +181,6 @@ pnpm qa:report          # aggregates sibling Vicacha repos when checked out loca
 
 ## TODO
 
-- [ ] Remove the `conventional-changelog-writer` override from `pnpm-workspace.yaml` once `semantic-release` ships `@semantic-release/release-notes-generator@15` (the `conventionalcommits@10` preset needs writer 9, but `release-notes-generator@14` bundles writer 8).
 - [ ] Open or review the upstream typescript-eslint issue for TypeScript 7 support ([#10940](https://github.com/typescript-eslint/typescript-eslint/issues/10940)). `typescript` is pinned to `6.0.3` because ESLint's `eslint.config.ts` crashes on TS 7 ("typescript-eslint does not support TS 7.0"); unpin once typescript-eslint supports it.
 - [ ] Replace the `preview.meta<Record<string, unknown>>` story typing workaround (needed since Storybook 11 makes `argTypes`-inferred args required while `.astro` props resolve as `any`) with real per-component prop types once `@storybook-astro` can infer them.
 

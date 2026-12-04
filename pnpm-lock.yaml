@@ -6,7 +6,6 @@ settings:
 
 overrides:
   mdast-util-to-markdown: 2.2.0
-  conventional-changelog-writer: 9.3.0
 
 importers:
 
